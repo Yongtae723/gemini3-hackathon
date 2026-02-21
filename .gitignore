@@ -1,0 +1,23 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# macOS
+.DS_Store
+
+# Backup files
+*.bak
+
+# Logs
+*.log
+
+# Test artifacts
+test_raw_image.bin
+
+# Model files (large binaries - download separately if needed)
+# *.task
